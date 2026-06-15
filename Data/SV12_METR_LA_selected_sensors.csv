@@ -1,0 +1,7 @@
+student,sensor_id,dataset,freeway,direction,latitude,longitude,lanes,detector_type,position_order,description,target_sensor,role
+SV12,770023,METR-LA,SR-24,N,37.311628,-122.025599,2,loop_detector,5,Los Angeles sensor 5 on SR-24 direction N,770023,target
+SV12,770028,METR-LA,I-80,S,37.32296,-122.009824,3,loop_detector,6,Los Angeles sensor 6 on I-80 direction S,770023,neighbor
+SV12,770033,METR-LA,US-101,E,37.339895,-121.992447,4,loop_detector,7,Los Angeles sensor 7 on US-101 direction E,770023,neighbor
+SV12,770038,METR-LA,I-880,W,37.356663,-121.976337,5,loop_detector,8,Los Angeles sensor 8 on I-880 direction W,770023,neighbor
+SV12,770043,METR-LA,I-405,N,37.370553,-121.953332,2,loop_detector,9,Los Angeles sensor 9 on I-405 direction N,770023,neighbor
+SV12,770048,METR-LA,SR-24,S,37.383864,-121.941427,3,loop_detector,10,Los Angeles sensor 10 on SR-24 direction S,770023,neighbor
